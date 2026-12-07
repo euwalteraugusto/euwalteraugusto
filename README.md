@@ -6,6 +6,7 @@
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/walteraugusto)
 [![Gmail](https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:walter.fonseca2377@gmail.com)
+[![Portfólio](https://img.shields.io/badge/Portf%C3%B3lio-euwalteraugusto.github.io-a78bfa?style=for-the-badge&logo=githubpages&logoColor=white)](https://euwalteraugusto.github.io)
 [![Currículo](https://img.shields.io/badge/Currículo-PDF-38BDF8?style=for-the-badge&logo=readthedocs&logoColor=white)](assets/curriculo-walter-fonseca.pdf)
 ![Status](https://img.shields.io/badge/Aberto_a_oportunidades-22c55e?style=for-the-badge)
 
