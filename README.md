@@ -6,7 +6,7 @@
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/walteraugusto)
 [![Gmail](https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:walter.fonseca2377@gmail.com)
-<!-- [![Currículo](https://img.shields.io/badge/Currículo-PDF-38BDF8?style=for-the-badge&logo=readthedocs&logoColor=white)](assets/curriculo-walter-fonseca.pdf) -->
+[![Currículo](https://img.shields.io/badge/Currículo-PDF-38BDF8?style=for-the-badge&logo=readthedocs&logoColor=white)](assets/curriculo-walter-fonseca.pdf)
 ![Status](https://img.shields.io/badge/Aberto_a_oportunidades-22c55e?style=for-the-badge)
 
 </div>
@@ -35,7 +35,7 @@ Vim de uma trajetória administrativa e de controle de processos para o universo
 | Contexto | Resultado | O que foi feito |
 |---|---|---|
 | **Creditas** (Seguros) | **~90%** menos trabalho manual | Automação de rotinas semanais e entregas operacionais com IA e scripts Python. |
-| **Videira Transportes** | **~80%** menos tempo de análise | Sistema automatizado de auditoria de faturas de pedágio. |
+| **Videira Transportes** | **~80%** menos tempo de análise | Auditoria automatizada de faturas de pedágio (+10 mil registros/mês), com divergências de até R$ 30 mil/mês identificadas. |
 | **Creditas** (Seguros) | **Alavancas contra churn mapeadas** | Estudo de cancelamentos (2024+): perfis, motivadores e impacto em receita/comissão. |
 
 <img src="assets/divider.svg" width="100%" alt="" />
@@ -101,7 +101,7 @@ Vim de uma trajetória administrativa e de controle de processos para o universo
 <details>
 <summary><b>Ver certificações</b></summary>
 
-- **IA Generativa & Agents:** Claude Code Action (Anthropic) · GitHub Copilot na Prática (Rocketseat) · Imersão Agentes IA (Hashtag) · IA Generativa (Alura)
+- **IA Generativa & Agents:** Claude Code in Action (Anthropic) · GitHub Copilot na Prática (Rocketseat) · Imersão Agentes IA (Hashtag) · IA Generativa (Alura)
 - **Dados & Cloud:** Gen AI e Dados (Bradesco) · Fundamentos da Infraestrutura AWS (DIO) · Alteryx do Zero (ITG) · Excel / Power Query Avançado (Alura/DIO)
 - **Desenvolvimento:** Python e Estruturas de Dados (DIO) · Modelagem de Software e Bancos de Dados Relacionais (São Judas / Bradesco)
 
