@@ -46,6 +46,7 @@ Vim de uma trajetória administrativa e de controle de processos para o universo
 |---|---|---|
 | 🧾 **[auditoria-pedagios](https://github.com/euwalteraugusto/auditoria-pedagios)** | Audita faturas de pedágio, encontra divergências entre relatórios e cobranças e exporta o resultado em Excel. | `Python` `Pandas` `Excel` |
 | 📧 **[mail-classifier](https://github.com/euwalteraugusto/mail-classifier)** | Classifica e roteia e-mails corporativos com LLM (Llama 3.1), com decisões explicáveis e saída em JSON. | `Python` `Flask` `LLM` |
+| 💰 **[agent-adam](https://github.com/euwalteraugusto/agent-adam)** | ADAM, agente financeiro com IA generativa (Llama 3.1 via Ollama) para consultoria financeira pessoal, com interface em Streamlit. | `Python` `LLM Agents` `Streamlit` |
 | ⚖️ **[triagem-ia-vs-heuristica](https://github.com/euwalteraugusto/triagem-ia-vs-heuristica)** | Compara IA generativa e heurística de palavras-chave em acurácia, custo e latência. | `Python` `LLM` |
 | 🏦 **[banco-digital](https://github.com/euwalteraugusto/banco-digital)** | Simula um banco digital com análise de transações e dashboard interativo. | `Python` `SQLite` `Streamlit` |
 | 🪙 **[crypto-data-pulse](https://github.com/euwalteraugusto/crypto-data-pulse)** | Pipeline ETL de dados de mercado de criptoativos extraídos via API. | `Python` `SQL` `ETL` |
