@@ -77,6 +77,24 @@ Vim de uma trajetória administrativa e de controle de processos para o universo
 
 <img src="assets/divider.svg" width="100%" alt="" />
 
+## 📊 GitHub em números
+
+<div align="center">
+
+<img src="assets/stats.svg" alt="Estatísticas do GitHub" width="560" />
+
+<br/><br/>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/euwalteraugusto/euwalteraugusto/output/snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/euwalteraugusto/euwalteraugusto/output/snake.svg" />
+  <img alt="Cobrinha comendo as contribuições" src="https://raw.githubusercontent.com/euwalteraugusto/euwalteraugusto/output/snake-dark.svg" width="100%" />
+</picture>
+
+</div>
+
+<img src="assets/divider.svg" width="100%" alt="" />
+
 ## 📜 Certificações
 
 <details>
