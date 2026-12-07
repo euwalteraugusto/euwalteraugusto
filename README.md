@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/banner.svg" alt="Walter Fonseca — Data & Process Analytics, Automação e IA Aplicada" width="100%" />
+<img src="assets/header.svg" alt="Walter Fonseca — Data & Process Analytics, Automação e IA Aplicada" width="100%" />
 
 **Analista de Dados & Processos @ Creditas** · Python · SQL · ETL · Agentes de LLM
 
